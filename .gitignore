@@ -39,3 +39,7 @@ yarn-debug.log*
 .yarn-integrity
 
 /config/master.key
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat

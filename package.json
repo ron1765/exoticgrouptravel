@@ -19,6 +19,6 @@
     "webpack-dev-server": "^3"
   },
   "scripts": {
-    "build": "export NODE_OPTIONS=--openssl-legacy-provider; gatsby build"
+    "build": "node init && export NODE_OPTIONS=--openssl-legacy-provider; gatsby build"
   }
 }
